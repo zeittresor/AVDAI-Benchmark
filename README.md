@@ -25,7 +25,7 @@ Output examples for "CHRONO-LATTICE_v7_(google_gemini_web).html":
 <img width="2560" height="1080" alt="2026-11-25 00_26_29-Greenshot" src="https://github.com/user-attachments/assets/5f061be2-925a-4a36-a910-edd73a885670" />
 
 
-Output examples for "CHRONO-LATTICE_v9_Infinite_Resonance_(combined_gemini_with_chatgpt6_2_hight).html":
+Output examples for "CHRONO-LATTICE_v9_Infinite_Resonance_(combined_gemini_with_chatgpt6_2_hight).html" (or watch this online at https://demo.zeittresor.de takes ~1min to load):
 
 <img width="2560" height="1080" alt="2026-11-25 12_17_51-Greenshot" src="https://github.com/user-attachments/assets/ac9a5512-1be6-49aa-aae7-9a7c17eef42a" />
 <img width="2560" height="1080" alt="2026-11-25 12_29_33-Greenshot" src="https://github.com/user-attachments/assets/9b5e9e25-70e7-49c6-a1ae-f2f651bfed7d" />
