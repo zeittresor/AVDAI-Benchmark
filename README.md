@@ -30,4 +30,5 @@ Output examples for "CHRONO-LATTICE_v9_Infinite_Resonance_(combined_gemini_with_
 <img width="2560" height="1080" alt="2026-11-25 12_17_51-Greenshot" src="https://github.com/user-attachments/assets/ac9a5512-1be6-49aa-aae7-9a7c17eef42a" />
 <img width="2560" height="1080" alt="2026-11-25 12_29_33-Greenshot" src="https://github.com/user-attachments/assets/9b5e9e25-70e7-49c6-a1ae-f2f651bfed7d" />
 <img width="2560" height="1080" alt="2026-11-25 12_11_21-Greenshot" src="https://github.com/user-attachments/assets/15c79b55-6dd1-4f29-ad3b-65268f11919f" />
+<img width="2560" height="1080" alt="2026-12-04 00_32_03-Greenshot" src="https://github.com/user-attachments/assets/ff23348b-f7a6-4aa3-94e3-8e6871ca084b" />
 
